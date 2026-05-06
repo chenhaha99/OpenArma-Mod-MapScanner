@@ -1,0 +1,8 @@
+GameProject {
+ ID "OAMapScanner"
+ GUID "68C90D07F621FD0E"
+ TITLE "OA_MapScanner"
+ Dependencies {
+  "58D0FB3206B6F859"
+ }
+}
